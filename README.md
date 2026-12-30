@@ -18,7 +18,7 @@ Each of these commands work with `gi` or `bisgit`. Just found out gi isn't going
 ### Merge Helpers
 
 - `gi backmerge <branch>` updates a branch and then merges it into the current branch.
-- `gi conflict <branch>` shows all conflicts that would occur in a merge.
+- `gi conflict <branch>` previews merge conflicts, including file location conflicts after directory renames (Git 2.38+).
 - `gi abort` and `gi continue` are useful in conflict resolution situations.
 - `gi files <ref>` shows files of the commit or stash.
 - `gi lines <ref> <ref?>` shows the number of lines changed. Use `-v` for verbose output.
