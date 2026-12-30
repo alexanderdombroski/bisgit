@@ -15,6 +15,12 @@
 - glossary command with advanced git terms
 - completions
 
+## [0.14.1] - 2026-12-30
+
+### Fixed
+
+- bisgit conflict detects rename conflicts (thanks [@ZCravenQ](https://github.com/ZCravenQ))
+
 ## [0.14.0] - 2026-12-26
 
 ### Changed
